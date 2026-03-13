@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.teorema.launcher.controller.UpdateController"
+      spacing="15"
+      style="-fx-background-color: #003152; -fx-padding: 30;">
+
+    <Label text="Teorema Updater"
+           style="-fx-font-size: 22; -fx-font-weight: bold; -fx-text-fill: #cdd6f4;"/>
+
+    <HBox spacing="20">
+        <Label fx:id="labelCurrentVersion"
+               text="Versão atual: -"
+               style="-fx-text-fill: #a6adc8;"/>
+        <Label fx:id="labelLatestVersion"
+               text="Versão nova: -"
+               style="-fx-text-fill: #a6e3a1;"/>
+    </HBox>
+
+    <Label fx:id="labelReleaseNotes"
+           text=""
+           style="-fx-text-fill: #89b4fa; -fx-font-style: italic;"
+           wrapText="true"/>
+
+    <ProgressBar fx:id="progressBar"
+                 progress="0"
+                 prefWidth="540"
+                 style="-fx-accent: #89b4fa;"/>
+
+    <Label fx:id="labelProgress"
+           text="Verificando atualizações..."
+           style="-fx-text-fill: #cdd6f4;"/>
+
+    <TextArea fx:id="logArea"
+              editable="false"
+              prefHeight="150"
+              style="-fx-control-inner-background: #313244; -fx-text-fill: #cdd6f4; -fx-font-family: monospace;"/>
+
+</VBox>
